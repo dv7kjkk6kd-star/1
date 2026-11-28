@@ -4,6 +4,9 @@ on:
     - cron: "13,43 11-14 * * 1-5"
     - cron: "13,43 17,18 * * 0"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["briefing_v*.py", "test_sync.py", ".github/workflows/briefing.yml"]
 permissions:
   contents: write
 concurrency:
@@ -21,7 +24,7 @@ jobs:
         run: |
           H=$(TZ=Europe/Prague date +%H%M)
           D=$(TZ=Europe/Prague date +%u)
-          if [ "$EVENT" = "workflow_dispatch" ]; then R=yes
+          if [ "$EVENT" = "workflow_dispatch" ] || [ "$EVENT" = "push" ]; then R=yes
           elif [ "$D" = "7" ] && [ "$H" -ge 1800 ] && [ "$H" -le 2200 ]; then R=yes
           elif [ "$H" -ge 1330 ] && [ "$H" -le 1630 ]; then R=yes
           else R=no; fi
@@ -33,6 +36,9 @@ jobs:
       - name: Instalace
         if: steps.t.outputs.run == 'yes'
         run: pip install -r requirements.txt
+      - name: Kontrola synchronizace
+        if: steps.t.outputs.run == 'yes'
+        run: python test_sync.py
       - name: Spuštění
         if: steps.t.outputs.run == 'yes'
         run: python "$(ls briefing_v*.py | sort -V | tail -1)"

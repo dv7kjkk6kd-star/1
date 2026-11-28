@@ -10,7 +10,10 @@ ROOT = Path(__file__).parent
 newest = max(ROOT.glob("briefing_v*.py"), key=lambda p: int(re.search(r"v(\d+)", p.name).group(1)))
 js = next(ast.literal_eval(n.value) for n in ast.parse(newest.read_text(encoding="utf-8")).body
           if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", None) == "CSYNC_JS")
-fn = re.search(r"function TDdecide\(.*?\n  \}", js, re.S).group(0)
+m = re.search(r"function TDdecide\(.*?\n  \}", js, re.S)
+if not m:
+    raise SystemExit(f"CHYBA: v {newest.name} chybí pravidlo synchronizace (TDdecide). Vznikla ze staré verze bez oprav?")
+fn = m.group(0)
 
 # (je tady, otisk tady, záznam na Cloudflare, otisk při minulé synchronizaci) -> co udělat
 cases = [
