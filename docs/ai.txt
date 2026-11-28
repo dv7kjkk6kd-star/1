@@ -1,4 +1,4 @@
-Datum a čas aktualizace: 28. 11. 2026 14:21 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
+Datum a čas aktualizace: 28. 11. 2026 23:15 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
 
 STRÁNKY WEBU:
 - Ráno: přehled: Přehled (Ranní souhrn trhu v kostce)
@@ -12,25 +12,25 @@ STRÁNKY WEBU:
 - Pomoc a nastavení: Příručka (Mapa aplikace: co kdy otevřít a kde co najdeš); AI asistent (Zeptej se na cokoliv o webu, dnešních datech i tradingu); Roadmap (Tvoje cesta k disciplinovanému obchodování); Nastavení (Účet, riziko a výchozí hodnoty)
 
 DNEŠNÍ BIAS: Bullish, skóre +7.2 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
-- složka Futures: +2.0 (váha 4.35) – Futures na Nasdaq a S&P 500 jsou v průměru +2,55 %.
+- složka Futures: +2.0 (váha 4.35) – Futures na Nasdaq a S&P 500 jsou v průměru +2,06 %.
 - složka Šířka akcií: +2.0 (váha 2.38) – 23 z 23 největších akcií je v plusu.
 - složka Strach (VIX): +2.0 (váha 1.5) – VIX se změnil o −11,16 %. Růst strachu bývá pro akcie špatný.
 - složka Dolar: -1.1 (váha 0.5) – Dolarový index se změnil o +0,33 %. Silný dolar akciím spíš škodí.
 - složka Výnosy dluhopisů: -0.9 (váha 1.0) – Výnos 10letých dluhopisů se změnil o +1,82 %. Růst výnosů tlačí akcie dolů.
 - složka Trend futures: +2.0 (váha 1.4) – Cena je o +3,20 % nad průměrem posledního dne.
-- složka Zprávy: +0.0 (váha 1.06) – Nálada v titulcích zpráv za 24 hodin: skóre +0.0 z 5.
+- složka Zprávy: -0.2 (váha 1.06) – Nálada v titulcích zpráv za 24 hodin: skóre −0.4 z 5.
 - složka Sezónnost: +2.0 (váha 0.47) – V tomto měsíci Nasdaq 100 historicky průměrně +3,38 %.
 - složka Statistika: +1.0 (váha 1.0) – Statistiky trhu pro dnešek: 1 výrazných situací spíš nahoru, 0 spíš dolů.
 Přesnost biasu: 10 z 19 dní (53 %).
 Posledních 5 dní (bias → skutečný pohyb Nasdaqu): 2026-11-09 Bullish → +3.40 %; 2026-11-10 Neutrální → -0.60 %; 2026-11-11 Bullish → +2.28 %; 2026-11-12 Mírně bearish → -0.30 %; 2026-11-13 Neutrální → -1.22 %
 
-SENTIMENT ZPRÁV (24 h): skóre +0.0 z 5, neutral.
-- Nasscom report: AI transforming India's IT jobs and call centers (Téma: práce)
-- Jensen Huang's reported affairs rattled Nvidia, echoing scandals that hit Bill Gates and Jeff Bezos (Téma: AI akcie)
-- First Citizens Bank to take over United Fidelity in biggest U.S. bank failure in two years (Seeking Alpha)
-- Higher Prices Test Holiday Shoppers (Bloomberg Markets)
-- Nvidia prepares for congressional hearings as tech industry braces for impact (Seeking Alpha)
-- Sphere's residency boom brings profitability into view (Seeking Alpha)
+SENTIMENT ZPRÁV (24 h): skóre -0.4 z 5, neutral.
+- Trump's New "Excess Capacity" Tariffs May be His Most Egregious Yet (Donald Trump (zprávy o něm))
+- Nasdaq-100 drops 15% amid AI stock fears; long-term diversified investors advised to stay calm. (Téma: Nasdaq)
+- Tron slips with US tariff proposals and inflation in focus for global risk context (Téma: inflace)
+- Elon Musk Hints Google Could Become a Bigger SpaceX Compute Client Than Anthropic (Elon Musk (zprávy o něm))
+- Why Buy Growth Stocks During the Nasdaq Correction When This Dividend King Is Quietly Paying Investors More Every Year? (Motley Fool)
+- After U.S. Stocks Surge 5.6% in a Single Week, Nonfarm Payrolls and Jensen Huang's Congressional Testimony Take Center Stage (Téma: práce)
 
 KALENDÁŘ ZPRÁV Z USA (nejbližší):
 
