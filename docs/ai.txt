@@ -1,11 +1,11 @@
-Datum a čas aktualizace: 28. 11. 2026 23:15 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
+Datum a čas aktualizace: 29. 11. 2026 20:55 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
 
 STRÁNKY WEBU:
 - Ráno: přehled: Přehled (Ranní souhrn trhu v kostce)
 - Zprávy a fundament (detaily): Zprávy a sentiment (Co dnešní zprávy znamenají pro Nasdaq a všechny titulky); Kalendář (Důležité zprávy z USA na celý týden); Predikce zpráv (Co se stane, když zpráva vyjde lépe nebo hůř); Fundament (Čísla z trhu, hodnocení oblastí a zprávy)
 - Směr trhu (detaily): Pre-market akcí (Největší akcie před otevřením burzy); Bias (Směr dne podle dat a RSI); Týdenní výhled (Co čekat od celého týdne)
 - Příprava 14:30–15:00: Pre-session rituál (Tvůj jediný ranní postup: 8 kroků před 15:00); Plán od mentora (Fotka nebo video od mentora, jeho zóny a jak mu vycházejí); Mindset (Jak se dnes cítím, dýchání a meditace); Plán dne (Limity na dnešek, pravidla rizika a kalkulačka)
-- Obchodování 15:00–18:00: Trpělivost (Během čekání: 6 otázek před vstupem, nutkání a pravidla); Deník obchodů (Tvoje obchody, statistiky a rozbor); Robot (TradingView) (Tvoje strategie z TradingView: obchody, výsledky a co se robot naučil); Backtest deník (Obchody z minulosti, na kterých se učíš)
+- Obchodování 15:00–18:00: Vstup a výstup (Rozsah po otevření, kde vstoupit, stop, cíl a konec obchodování v 15:55 v New Yorku); Time Machine (Jak by tvůj obchod dopadl na skutečných dnech z minulosti); Trpělivost (Během čekání: 6 otázek před vstupem, nutkání a pravidla); Deník obchodů (Tvoje obchody, statistiky a rozbor); Robot (TradingView) (Tvoje strategie z TradingView: obchody, výsledky a co se robot naučil); Backtest deník (Obchody z minulosti, na kterých se učíš)
 - Konec dne: Uzavření dne (Po obchodu, zhodnocení dne a já dnes versus já včera)
 - Učení o trhu: Přesnost biasu (Jak často měl bias pravdu); Statistiky trhu (Dny v týdnu, gapy, VIX, dluhopisy, dolar a první půlhodina); Rozsahy a seance (Kolik bodů se trh hýbe, nejživější hodiny, noc a první hodina); Souvislosti trhů (Nasdaq proti S&P 500, Russellu, polovodičům, zlatu, ropě a bitcoinu)
 - Knihy: Knihy o tradingu (Hlavní myšlenky slavných knih o tradingu a psychologii)
@@ -18,21 +18,29 @@ DNEŠNÍ BIAS: Bullish, skóre +7.2 z 10 (−10 až +10). Bias se ukládá do 15
 - složka Dolar: -1.1 (váha 0.5) – Dolarový index se změnil o +0,33 %. Silný dolar akciím spíš škodí.
 - složka Výnosy dluhopisů: -0.9 (váha 1.0) – Výnos 10letých dluhopisů se změnil o +1,82 %. Růst výnosů tlačí akcie dolů.
 - složka Trend futures: +2.0 (váha 1.4) – Cena je o +3,20 % nad průměrem posledního dne.
-- složka Zprávy: -0.2 (váha 1.06) – Nálada v titulcích zpráv za 24 hodin: skóre −0.4 z 5.
+- složka Zprávy: -0.2 (váha 1.06) – Nálada v titulcích zpráv za 24 hodin: skóre −0.5 z 5.
 - složka Sezónnost: +2.0 (váha 0.47) – V tomto měsíci Nasdaq 100 historicky průměrně +3,38 %.
 - složka Statistika: +1.0 (váha 1.0) – Statistiky trhu pro dnešek: 1 výrazných situací spíš nahoru, 0 spíš dolů.
 Přesnost biasu: 10 z 19 dní (53 %).
 Posledních 5 dní (bias → skutečný pohyb Nasdaqu): 2026-11-09 Bullish → +3.40 %; 2026-11-10 Neutrální → -0.60 %; 2026-11-11 Bullish → +2.28 %; 2026-11-12 Mírně bearish → -0.30 %; 2026-11-13 Neutrální → -1.22 %
 
-SENTIMENT ZPRÁV (24 h): skóre -0.4 z 5, neutral.
-- Trump's New "Excess Capacity" Tariffs May be His Most Egregious Yet (Donald Trump (zprávy o něm))
-- Nasdaq-100 drops 15% amid AI stock fears; long-term diversified investors advised to stay calm. (Téma: Nasdaq)
-- Tron slips with US tariff proposals and inflation in focus for global risk context (Téma: inflace)
-- Elon Musk Hints Google Could Become a Bigger SpaceX Compute Client Than Anthropic (Elon Musk (zprávy o něm))
-- Why Buy Growth Stocks During the Nasdaq Correction When This Dividend King Is Quietly Paying Investors More Every Year? (Motley Fool)
-- After U.S. Stocks Surge 5.6% in a Single Week, Nonfarm Payrolls and Jensen Huang's Congressional Testimony Take Center Stage (Téma: práce)
+SENTIMENT ZPRÁV (24 h): skóre -0.5 z 5, neutral.
+- Major Oil Producing Nations Postpone Decision on 2027 Production Goals (Barron's)
+- ‘Hunger Games’ leads Thanksgiving box office as holiday ticket sales fall 25% (Seeking Alpha)
+- BOE’s Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are (Téma: inflace)
+- US lawmakers seek answers from Nvidia chief over alleged China chip smuggling (Téma: AI akcie)
+- SpaceX News (Barron's)
+- Nebius, CoreWeave face risk of removal from Nasdaq-100 (Téma: Nasdaq)
 
 KALENDÁŘ ZPRÁV Z USA (nejbližší):
+- Tue 1. 12. 16:00: ISM Manufacturing PMI (dopad střední, očekávání 55.2, minule 55.5)
+- Tue 1. 12. 16:00: JOLTS Job Openings (dopad střední, očekávání 7.49M, minule 7.52M)
+- Thu 3. 12. 16:00: ISM Services PMI (dopad střední, očekávání 54.6, minule 54.5)
+- Fri 4. 12. 14:30: Average Hourly Earnings m/m (dopad vysoký, očekávání 0.3%, minule 0.4%)
+- Fri 4. 12. 14:30: Non-Farm Employment Change (dopad vysoký, očekávání 92K, minule 165K)
+- Fri 4. 12. 14:30: Unemployment Rate (dopad vysoký, očekávání 4.1%, minule 4.1%)
+- Fri 4. 12. 16:00: Prelim UoM Consumer Sentiment (dopad střední, očekávání 53.1, minule 51.0)
+- Fri 4. 12. 16:00: Prelim UoM Inflation Expectations (dopad střední, očekávání –, minule 4.3%)
 
 STATISTIKY TRHU pro dnešek: 1 výrazných situací spíš nahoru, 0 spíš dolů (po zkoušce naživo).
 Archiv Nasdaqu: 1275 dní, Nasdaq rostl v 54 % dní.
