@@ -1,4 +1,4 @@
-Datum a čas aktualizace: 4. 12. 2026 07:32 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
+Datum a čas aktualizace: 4. 12. 2026 07:36 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
 
 STRÁNKY WEBU:
 - Ráno: přehled: Přehled (Ranní souhrn trhu v kostce)
@@ -11,24 +11,24 @@ STRÁNKY WEBU:
 - Knihy: Knihy o tradingu (Hlavní myšlenky slavných knih o tradingu a psychologii)
 - Pomoc a nastavení: Příručka (Mapa aplikace: co kdy otevřít a kde co najdeš); AI asistent (Zeptej se na cokoliv o webu, dnešních datech i tradingu); Roadmap (Tvoje cesta k disciplinovanému obchodování); Nastavení (Účet, riziko a výchozí hodnoty)
 
-DNEŠNÍ BIAS: Bearish, skóre -5.2 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
-- složka Futures: -2.0 (váha 4.5) – Futures na Nasdaq a S&P 500 jsou v průměru −1,69 %.
-- složka Šířka akcií: -0.6 (váha 2.5) – 8 z 23 největších akcií je v plusu.
-- složka Strach (VIX): -0.1 (váha 2.29) – VIX se změnil o +0,44 %. Růst strachu bývá pro akcie špatný.
-- složka Výnosy dluhopisů: -0.0 (váha 0.94) – Výnos 10letých dluhopisů se změnil o +0,00 %. Růst výnosů tlačí akcie dolů.
-- složka Trend futures: -2.0 (váha 1.45) – Cena je o +1,39 % pod průměrem posledního dne.
-- složka Zprávy: -0.1 (váha 1.12) – Nálada v titulcích zpráv za 24 hodin: skóre −0.3 z 5.
-- složka Sezónnost: -0.1 (váha 0.44) – V tomto měsíci Nasdaq 100 historicky průměrně −0,19 %.
+DNEŠNÍ BIAS: Bearish, skóre -5.4 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
+- složka Futures: -2.0 (váha 4.26) – Futures na Nasdaq a S&P 500 jsou v průměru −1,79 %.
+- složka Šířka akcií: -0.6 (váha 2.36) – 8 z 23 největších akcií je v plusu.
+- složka Strach (VIX): -0.1 (váha 2.17) – VIX se změnil o +0,44 %. Růst strachu bývá pro akcie špatný.
+- složka Dolar: -0.2 (váha 0.5) – Dolarový index se změnil o +0,06 %. Silný dolar akciím spíš škodí.
+- složka Trend futures: -2.0 (váha 1.38) – Cena je o +1,52 % pod průměrem posledního dne.
+- složka Zprávy: -0.1 (váha 1.06) – Nálada v titulcích zpráv za 24 hodin: skóre −0.3 z 5.
+- složka Sezónnost: -0.1 (váha 0.41) – V tomto měsíci Nasdaq 100 historicky průměrně −0,19 %.
 Přesnost biasu: 11 z 21 dní (52 %).
 Posledních 5 dní (bias → skutečný pohyb Nasdaqu): 2026-11-11 Bullish → +2.28 %; 2026-11-12 Mírně bearish → -0.30 %; 2026-11-13 Neutrální → -1.22 %; 2026-11-25 Bearish → -0.64 %; 2026-12-03 Bearish → +0.89 %
 
 SENTIMENT ZPRÁV (24 h): skóre -0.3 z 5, neutral.
+- BOJ sees rising inflation risks, but no wage-price spiral, sources say (Téma: inflace)
+- Cooper outlines at least $50M annual savings plan while guiding Q1 2027 EPS of $1.00-$1.04 (Seeking Alpha)
+- PagerDuty expects FY 2027 revenue of $495.5M-$497.5M while targeting ~27% operating margin (Seeking Alpha)
 - Who are the winners and losers from the Scottish Budget? (BBC Business)
 - Fear AI could break encryption sends investors chasing quantum-safe assets (Investing.com)
 - Wealthfront expects adjusted EBITDA margins to reaccelerate above 40% in H2 fiscal 2028 as it plans January 2027 cash account rollout (Seeking Alpha)
-- A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison (CNBC)
-- Anthropic secures Nasdaq 100 spot after volatile post-IPO ride (Investing.com)
-- Bristol Myers Squibb opens $530M flagship R&D facility in San Diego (Seeking Alpha)
 
 KALENDÁŘ ZPRÁV Z USA (nejbližší):
 - Fri 4. 12. 14:30: Average Hourly Earnings m/m (dopad vysoký, očekávání 0.3%, minule 0.4%)
