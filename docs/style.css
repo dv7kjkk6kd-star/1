@@ -343,3 +343,14 @@ div.mg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}div.mg>*{min-width:0}di
 .bkfab{position:fixed;right:22px;bottom:22px;z-index:80;padding:13px 20px;border-radius:99px;font-weight:700;font-size:16px;box-shadow:0 10px 30px rgba(139,124,255,.55)}
 .bkfab:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(139,124,255,.75)}
 @media(max-width:760px){.bkfab{right:14px;bottom:14px;padding:11px 16px;font-size:15px}}
+
+/* ===== v149: animace (kawai: Blur In, Slide Up) ===== */
+.asplit .aw{display:inline-block;white-space:nowrap}
+.asplit .ac{display:inline-block;opacity:0;filter:blur(12px);transform:translateY(.25em) scale(1.06)}
+.asplit.ago .ac{animation:aBlurIn .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*28ms)}
+@keyframes aBlurIn{to{opacity:1;filter:blur(0);transform:none}}
+.ablur{animation:aBlurIn .9s cubic-bezier(.2,.7,.2,1) both;opacity:0;filter:blur(12px);transform:translateY(.2em)}
+section.arv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
+section.arv.ain{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.ablur,.asplit .ac,section.arv{opacity:1!important;filter:none!important;transform:none!important;animation:none!important;transition:none!important}}
+@media print{.ablur,.asplit .ac,section.arv{opacity:1!important;filter:none!important;transform:none!important}}
