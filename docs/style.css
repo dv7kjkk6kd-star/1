@@ -354,3 +354,6 @@ section.arv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,tra
 section.arv.ain{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.ablur,.asplit .ac,section.arv{opacity:1!important;filter:none!important;transform:none!important;animation:none!important;transition:none!important}}
 @media print{.ablur,.asplit .ac,section.arv{opacity:1!important;filter:none!important;transform:none!important}}
+
+/* ===== v150: tachometr v kartě jiného dne ===== */
+.dv-gauge{display:flex;justify-content:center;margin:6px 0 4px}.dv-gauge .gbox{max-width:260px}

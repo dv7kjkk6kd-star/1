@@ -1,4 +1,4 @@
-Datum a čas aktualizace: 5. 12. 2026 10:29 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
+Datum a čas aktualizace: 7. 12. 2026 18:08 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
 
 STRÁNKY WEBU:
 - Ráno: přehled: Přehled (Ranní souhrn trhu v kostce)
@@ -11,27 +11,37 @@ STRÁNKY WEBU:
 - Knihy: Knihy o tradingu (Hlavní myšlenky slavných knih o tradingu a psychologii)
 - Pomoc a nastavení: Příručka (Mapa aplikace: co kdy otevřít a kde co najdeš); AI asistent (Zeptej se na cokoliv o webu, dnešních datech i tradingu); Roadmap (Tvoje cesta k disciplinovanému obchodování); Nastavení (Účet, riziko a výchozí hodnoty)
 
-DNEŠNÍ BIAS: Bearish, skóre -6.2 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
-- složka Futures: -2.0 (váha 4.26) – Futures na Nasdaq a S&P 500 jsou v průměru −2,04 %.
-- složka Šířka akcií: -0.8 (váha 2.36) – 7 z 23 největších akcií je v plusu.
-- složka Strach (VIX): -2.0 (váha 2.17) – VIX se změnil o +17,39 %. Růst strachu bývá pro akcie špatný.
-- složka Dolar: +0.4 (váha 0.5) – Dolarový index se změnil o −0,13 %. Silný dolar akciím spíš škodí.
-- složka Trend futures: -1.6 (váha 1.38) – Cena je o +0,82 % pod průměrem posledního dne.
-- složka Zprávy: -0.4 (váha 1.06) – Nálada v titulcích zpráv za 24 hodin: skóre −0.9 z 5.
+DNEŠNÍ BIAS: Bearish, skóre -5.1 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
+- složka Futures: -2.0 (váha 4.26) – Futures na Nasdaq a S&P 500 jsou v průměru −1,25 %.
+- složka Šířka akcií: -0.1 (váha 2.36) – 11 z 23 největších akcií je v plusu.
+- složka Strach (VIX): -1.8 (váha 2.17) – VIX se změnil o +9,00 %. Růst strachu bývá pro akcie špatný.
+- složka Dolar: +0.7 (váha 0.5) – Dolarový index se změnil o −0,21 %. Silný dolar akciím spíš škodí.
+- složka Výnosy dluhopisů: +0.1 (váha 0.88) – Výnos 10letých dluhopisů se změnil o −0,20 %. Růst výnosů tlačí akcie dolů.
+- složka Trend futures: -2.0 (váha 1.38) – Cena je o +1,11 % pod průměrem posledního dne.
+- složka Zprávy: -0.2 (váha 1.06) – Nálada v titulcích zpráv za 24 hodin: skóre −0.5 z 5.
 - složka Sezónnost: -0.1 (váha 0.41) – V tomto měsíci Nasdaq 100 historicky průměrně −0,19 %.
 - složka Statistika: +1.0 (váha 1.0) – Statistiky trhu pro dnešek: 1 výrazných situací spíš nahoru, 0 spíš dolů.
-Přesnost biasu: 11 z 21 dní (52 %).
-Posledních 5 dní (bias → skutečný pohyb Nasdaqu): 2026-11-11 Bullish → +2.28 %; 2026-11-12 Mírně bearish → -0.30 %; 2026-11-13 Neutrální → -1.22 %; 2026-11-25 Bearish → -0.64 %; 2026-12-03 Bearish → +0.89 %
+Přesnost biasu: 12 z 22 dní (55 %).
+Posledních 5 dní (bias → skutečný pohyb Nasdaqu): 2026-11-12 Mírně bearish → -0.30 %; 2026-11-13 Neutrální → -1.22 %; 2026-11-25 Bearish → -0.64 %; 2026-12-03 Bearish → +0.89 %; 2026-12-04 Bearish → -2.59 %
 
-SENTIMENT ZPRÁV (24 h): skóre -0.9 z 5, bearish.
-- Nasdaq 100 Forecast: AI Selloff Raises Risk of a Drop to 23,500 (Téma: Nasdaq)
-- 2 Payments Stocks to Buy and Hold Through 2036 (Nasdaq.com)
-- Reddit, Elon Musk’s X Received Social Security Numbers, Other Sensitive Applicant Data From US Banks: Rep (Elon Musk (zprávy o něm))
-- Inflation Is Becoming Less About Energy, And Markets Should Be Worried (Téma: inflace)
-- If You Can Only Buy 1 &quot;Magnificent Seven&quot; Stock Before 2027, Make It This 1 (Nasdaq.com)
-- AI-driven inflation pressures Federal Reserve on rate decisions (Téma: Fed)
+SENTIMENT ZPRÁV (24 h): skóre -0.5 z 5, neutral.
+- Midday Markets Need to Know: Gun stocks fall on court ruling, U.S. jet downed by friendly fire, and more (Seeking Alpha)
+- Belgium stocks lower at close of trade; BEL 20 down 0.47% (Investing.com)
+- Trivago stock rises after Meta’s Muse AI agent integration (Investing.com)
+- Fed preview: Fed considers oversized hike as Trump presses for 'giant' cut (Téma: práce)
+- Uncle Nearest whiskey founders charged in $250M fraud (CNBC)
+- How China Exploited a Loophole to Access Nvidia Chips and American Money (Téma: AI akcie)
 
 KALENDÁŘ ZPRÁV Z USA (nejbližší):
+- Wed 9. 12. 20:00: Federal Funds Rate (dopad vysoký, očekávání 4.25%, minule 4.00%)
+- Wed 9. 12. 20:00: FOMC Economic Projections (dopad vysoký, očekávání –, minule –)
+- Wed 9. 12. 20:00: FOMC Statement (dopad vysoký, očekávání –, minule –)
+- Wed 9. 12. 20:30: FOMC Press Conference (dopad vysoký, očekávání –, minule –)
+- Thu 10. 12. 14:30: Core CPI m/m (dopad vysoký, očekávání 0.2%, minule 0.3%)
+- Thu 10. 12. 14:30: Core CPI y/y (dopad vysoký, očekávání 2.9%, minule 2.6%)
+- Thu 10. 12. 14:30: CPI m/m (dopad vysoký, očekávání -0.1%, minule 0.4%)
+- Thu 10. 12. 14:30: CPI y/y (dopad vysoký, očekávání 3.7%, minule 3.7%)
+- Fri 11. 12. 20:00: FOMC Member Waller Speaks (dopad střední, očekávání –, minule –)
 
 STATISTIKY TRHU pro dnešek: 1 výrazných situací spíš nahoru, 0 spíš dolů (po zkoušce naživo).
 Archiv Nasdaqu: 1280 dní, Nasdaq rostl v 54 % dní.
