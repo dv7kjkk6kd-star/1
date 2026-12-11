@@ -1,4 +1,4 @@
-Datum a čas aktualizace: 11. 12. 2026 19:58 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
+Datum a čas aktualizace: 11. 12. 2026 20:04 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
 
 STRÁNKY WEBU:
 - Ráno: přehled: Přehled (Ranní souhrn trhu v kostce)
@@ -12,25 +12,24 @@ STRÁNKY WEBU:
 - Knihy: Knihy o tradingu (Hlavní myšlenky slavných knih o tradingu a psychologii)
 - Pomoc a nastavení: Příručka (Mapa aplikace: co kdy otevřít a kde co najdeš); AI asistent (Zeptej se na cokoliv o webu, dnešních datech i tradingu); Roadmap (Tvoje cesta k disciplinovanému obchodování); Nastavení (Účet, riziko a výchozí hodnoty)
 
-DNEŠNÍ BIAS: Bullish, skóre +7.0 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
-- složka Futures: +2.0 (váha 4.41) – Futures na Nasdaq a S&P 500 jsou v průměru +1,30 %.
-- složka Šířka akcií: +1.1 (váha 2.48) – 18 z 23 největších akcií je v plusu.
-- složka Strach (VIX): +2.0 (váha 2.25) – VIX se změnil o −13,08 %. Růst strachu bývá pro akcie špatný.
-- složka Dolar: +0.4 (váha 0.53) – Dolarový index se změnil o −0,12 %. Silný dolar akciím spíš škodí.
-- složka Výnosy dluhopisů: +0.4 (váha 0.88) – Výnos 10letých dluhopisů se změnil o −0,85 %. Růst výnosů tlačí akcie dolů.
-- složka Trend futures: +2.0 (váha 1.42) – Cena je o +1,75 % nad průměrem posledního dne.
-- složka Zprávy: -0.4 (váha 1.12) – Nálada v titulcích zpráv za 24 hodin: skóre −1.1 z 5.
+DNEŠNÍ BIAS: Bullish, skóre +7.1 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
+- složka Futures: +2.0 (váha 4.41) – Futures na Nasdaq a S&P 500 jsou v průměru +1,26 %.
+- složka Šířka akcií: +1.0 (váha 2.48) – 17 z 23 největších akcií je v plusu.
+- složka Strach (VIX): +2.0 (váha 2.25) – VIX se změnil o −13,34 %. Růst strachu bývá pro akcie špatný.
+- složka Výnosy dluhopisů: +0.4 (váha 0.88) – Výnos 10letých dluhopisů se změnil o −0,77 %. Růst výnosů tlačí akcie dolů.
+- složka Trend futures: +2.0 (váha 1.42) – Cena je o +1,74 % nad průměrem posledního dne.
+- složka Zprávy: -0.4 (váha 1.12) – Nálada v titulcích zpráv za 24 hodin: skóre −0.9 z 5.
 - složka Sezónnost: -0.1 (váha 0.44) – V tomto měsíci Nasdaq 100 historicky průměrně −0,19 %.
 Přesnost biasu: 12 z 22 dní (55 %).
 Posledních 5 dní (bias → skutečný pohyb Nasdaqu): 2026-11-12 Mírně bearish → -0.30 %; 2026-11-13 Neutrální → -1.22 %; 2026-11-25 Bearish → -0.64 %; 2026-12-03 Bearish → +0.89 %; 2026-12-04 Bearish → -2.59 %
 
-SENTIMENT ZPRÁV (24 h): skóre -1.1 z 5, bearish.
+SENTIMENT ZPRÁV (24 h): skóre -0.9 z 5, bearish.
+- CSI: Inflation in the Midwest cools, but still above national average (Téma: inflace)
+- Trump-Xi Miami G20 meet aimed at avoiding all-out trade war: Ex USTR official Cutler (Téma: cla)
+- White House to proceed with hearing for Fed's Cook despite lawyer's objections (Téma: Fed)
 - Micron Technology climbs 7% as semiconductor stocks move higher (Seeking Alpha)
 - U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue (CNBC)
 - Planet Labs Analyst Slashes Price Target Despite Solid Q3, Record Contract Win (Benzinga)
-- Medtronic weighs exiting lower-growth segments in China: Reuters (Seeking Alpha)
-- Apollo and CVC are exploring potential bids for part of Melrose Industires (Investing.com)
-- National Beverage drops 12% as Q2 EPS misses estimates (Seeking Alpha)
 
 KALENDÁŘ ZPRÁV Z USA (nejbližší):
 - Fri 11. 12. 20:00: FOMC Member Waller Speaks (dopad střední, očekávání –, minule –)
