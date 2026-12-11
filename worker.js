@@ -2,6 +2,7 @@
 // TradingView pošle při každém obchodu strategie zprávu sem a stránka Robot si ji odtud přečte.
 // Potřebuje: KV úložiště napojené pod názvem OBCHODY a proměnnou TOKEN (tajné heslo, které je i v adrese webhooku).
 // Pro AI asistenta: napojení Workers AI pod názvem AI (zdarma do denního limitu). Volitelně AI_LIMIT (počet otázek za den, výchozí 40).
+// Verze 5: plány od mentora z Discordu – bot čte kanál (DISCORD_TOKEN = token bota, DISCORD_CHANNEL = ID kanálu, víc kanálů odděl čárkou) v pracovní dny 13:00–15:15 pražského času při každém Cron Triggeru (doporučeno "*/10 * * * *") a zapíše zprávy i obrázky do plánu na daný den. Ruční spuštění: GET /discord/run?t=TOKEN.
 // Verze 4: upozornění na Macu (Web Push) – /push/..., plus naplánované spouštění (Cron Trigger "0 * * * *" – posílá se jen v sobotu a v neděli v 10:00 pražského času).
 // Verze 3: synchronizace celé aplikace mezi zařízeními (/sync/...).
 // Verze 2: kontrola spojení (/status, /ping) a plány od mentora na všech zařízeních (/mentor/...), chráněné stejným heslem TOKEN.
@@ -12,7 +13,7 @@ function json(data, status = 200, extra = {}) {
   return new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json; charset=utf-8", ...CORS, ...extra } });
 }
 
-const VERZE = 4;
+const VERZE = 5;
 const okTok = (env, url) => !!env.TOKEN && url.searchParams.get("t") === env.TOKEN;
 function text(t, status = 200) { return new Response(t, { status, headers: { "Content-Type": "text/plain; charset=utf-8", ...CORS } }); }
 async function logPut(env, key, data) { try { await env.OBCHODY.put(key, JSON.stringify(data), { expirationTtl: 60 * 24 * 3600 }); } catch (e) {} }
@@ -75,8 +76,53 @@ async function cron(env) {
   await pushAll(env, msg);
 }
 
+// ---------- Discord → plány od mentora (v5) ----------
+const rid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+async function discordPull(env) {
+  if (!env.DISCORD_TOKEN || !env.DISCORD_CHANNEL) return { ok: false, chyba: "Ve Workeru chybí DISCORD_TOKEN nebo DISCORD_CHANNEL." };
+  const H = { Authorization: "Bot " + env.DISCORD_TOKEN, "User-Agent": "KompasKlidu (discord-import, 5)" };
+  let nMsg = 0, nFile = 0; const err = [];
+  for (const ch of String(env.DISCORD_CHANNEL).split(",").map(x => x.trim()).filter(Boolean)) {
+    const lk = "dc:last:" + ch, last = await env.OBCHODY.get(lk);
+    const r = await fetch("https://discord.com/api/v10/channels/" + ch + "/messages?limit=" + (last ? "50&after=" + last : "20"), { headers: H });
+    if (!r.ok) { err.push("kanál " + ch + ": " + r.status + (r.status === 403 ? " (bot nemá přístup do kanálu)" : r.status === 401 ? " (špatný token bota)" : "")); continue; }
+    const msgs = (await r.json()).sort((a, b) => (BigInt(a.id) < BigInt(b.id) ? -1 : 1));
+    for (const m of msgs) {
+      const day = prague(new Date(m.timestamp)); let d = day.date;
+      if (day.hour >= 22) d = addDays(d, 1); while (wdOf(d) === 0 || wdOf(d) === 6) d = addDays(d, 1); // večerní/víkendový plán patří na další obchodní den
+      const urls = (m.attachments || []).map(a => ({ u: a.url, n: a.filename || "soubor", t: a.content_type || "", sz: a.size || 0 }))
+        .concat((m.embeds || []).map(e => e.image || e.thumbnail).filter(Boolean).map(i => ({ u: i.url, n: "obrazek.png", t: "image/png", sz: 0 })));
+      const txt = String(m.content || "").trim();
+      if (txt || urls.length) {
+        let plan = null; try { plan = JSON.parse(await env.OBCHODY.get("m:" + d)); } catch (e) {}
+        if (!plan || !plan.date) plan = { date: d, dir: "", zones: [], note: "", files: [] };
+        const head = "💬 Discord " + String(day.hour).padStart(2, "0") + ":" + String(day.minute).padStart(2, "0") + (m.author ? " (" + (m.author.global_name || m.author.username) + ")" : "");
+        if (!(plan.note || "").includes("[dc:" + m.id + "]")) {
+          plan.note = ((plan.note ? plan.note + "\n\n" : "") + head + " [dc:" + m.id + "]" + (txt ? "\n" + txt : "")).slice(0, 200000);
+          for (const a of urls) {
+            if (a.sz > 24 * 1048576 || plan.files.length >= 40) { plan.note += "\n(soubor " + a.n + " je moc velký, otevři ho v Discordu)"; continue; }
+            try { const fr = await fetch(a.u); if (!fr.ok) continue; const buf = await fr.arrayBuffer(); if (buf.byteLength > 24 * 1048576) continue;
+              const fid = rid(), type = (a.t || fr.headers.get("Content-Type") || "application/octet-stream").slice(0, 80);
+              await env.OBCHODY.put("mf:" + d + ":" + fid, buf, { metadata: { type } }); plan.files.push({ fid, type, name: a.n.slice(0, 120) }); nFile++; } catch (e) {}
+          }
+          plan.saved = Date.now();
+          await env.OBCHODY.put("m:" + d, JSON.stringify(plan), { metadata: { saved: plan.saved, n: plan.files.length } }); nMsg++;
+        }
+      }
+      await env.OBCHODY.put(lk, m.id);
+    }
+  }
+  const res = { ok: !err.length, zprav: nMsg, souboru: nFile, chyby: err, cas: new Date().toISOString() };
+  await env.OBCHODY.put("dc:log", JSON.stringify(res));
+  return res;
+}
+
 export default {
-  async scheduled(event, env, ctx) { ctx.waitUntil(cron(env)); },
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(cron(env));
+    const n = prague(new Date()), m = n.hour * 60 + n.minute; // Discord jen Po–Pá 13:00–15:15 (tehdy mentor plán přidává), tlačítko na webu funguje kdykoli
+    if (n.wd >= 1 && n.wd <= 5 && m >= 780 && m <= 915) ctx.waitUntil(discordPull(env).catch(() => {}));
+  },
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
@@ -176,6 +222,13 @@ export default {
       return okTok(env, url) ? text("✅ Heslo sedí. Worker běží (verze " + VERZE + ").") : text("❌ Špatné heslo. Zkontroluj, co máš za ?t= ve webhooku v TradingView.", 403);
     }
 
+    // 6b) Discord: ruční spuštění a stav – GET /discord/run?t=TOKEN, GET /discord/status?t=TOKEN
+    if (url.pathname === "/discord/run" || url.pathname === "/discord/status") {
+      if (!okTok(env, url)) return json({ ok: false, chyba: "špatné heslo" }, 403);
+      if (url.pathname === "/discord/run") return json(await discordPull(env), 200, { "Cache-Control": "no-store" });
+      let l = null; try { l = JSON.parse(await env.OBCHODY.get("dc:log")); } catch (e) {}
+      return json({ zapnuto: !!(env.DISCORD_TOKEN && env.DISCORD_CHANNEL), posledni: l }, 200, { "Cache-Control": "no-store" });
+    }
     // 7) Plány od mentora (synchronizace mezi zařízeními) – vždy s heslem ?t=TOKEN
     if (url.pathname.startsWith("/mentor/")) {
       if (!okTok(env, url)) return json({ ok: false, chyba: "špatné heslo" }, 403);
