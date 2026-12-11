@@ -357,3 +357,6 @@ section.arv.ain{opacity:1;transform:none}
 
 /* ===== v150: tachometr v kartě jiného dne ===== */
 .dv-gauge{display:flex;justify-content:center;margin:6px 0 4px}.dv-gauge .gbox{max-width:260px}
+
+/* ===== v151: zóny na otočku ===== */
+.zn-now td{background:rgba(139,124,255,.14);color:var(--ink);font-weight:600}
