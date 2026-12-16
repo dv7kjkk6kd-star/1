@@ -1,4 +1,4 @@
-Datum a čas aktualizace: 15. 12. 2026 18:04 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
+Datum a čas aktualizace: 16. 12. 2026 12:17 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
 
 STRÁNKY WEBU:
 - Ráno: přehled: Přehled (Ranní souhrn trhu v kostce)
@@ -12,25 +12,25 @@ STRÁNKY WEBU:
 - Knihy: Knihy o tradingu (Hlavní myšlenky slavných knih o tradingu a psychologii)
 - Pomoc a nastavení: Příručka (Mapa aplikace: co kdy otevřít a kde co najdeš); AI asistent (Zeptej se na cokoliv o webu, dnešních datech i tradingu); Roadmap (Tvoje cesta k disciplinovanému obchodování); Nastavení (Účet, riziko a výchozí hodnoty)
 
-DNEŠNÍ BIAS: Mírně bullish, skóre +2.6 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
-- složka Futures: +2.0 (váha 4.41) – Futures na Nasdaq a S&P 500 jsou v průměru +1,02 %.
-- složka Šířka akcií: -0.4 (váha 2.48) – 9 z 23 největších akcií je v plusu.
-- složka Strach (VIX): -0.2 (váha 2.25) – VIX se změnil o +1,18 %. Růst strachu bývá pro akcie špatný.
-- složka Dolar: +0.3 (váha 0.53) – Dolarový index se změnil o −0,10 %. Silný dolar akciím spíš škodí.
-- složka Výnosy dluhopisů: +0.0 (váha 0.88) – Výnos 10letých dluhopisů se změnil o −0,08 %. Růst výnosů tlačí akcie dolů.
-- složka Trend futures: -0.2 (váha 1.42) – Cena je o +0,08 % pod průměrem posledního dne.
-- složka Zprávy: -0.1 (váha 1.12) – Nálada v titulcích zpráv za 24 hodin: skóre −0.3 z 5.
+DNEŠNÍ BIAS: Mírně bullish, skóre +2.4 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
+- složka Futures: +2.0 (váha 4.41) – Futures na Nasdaq a S&P 500 jsou v průměru +1,58 %.
+- složka Šířka akcií: -0.6 (váha 2.48) – 8 z 23 největších akcií je v plusu.
+- složka Strach (VIX): -0.1 (váha 2.25) – VIX se změnil o +0,28 %. Růst strachu bývá pro akcie špatný.
+- složka Dolar: -1.2 (váha 0.53) – Dolarový index se změnil o +0,36 %. Silný dolar akciím spíš škodí.
+- složka Výnosy dluhopisů: +0.2 (váha 0.88) – Výnos 10letých dluhopisů se změnil o −0,49 %. Růst výnosů tlačí akcie dolů.
+- složka Trend futures: +0.1 (váha 1.42) – Cena je o +0,07 % nad průměrem posledního dne.
+- složka Zprávy: -0.2 (váha 1.12) – Nálada v titulcích zpráv za 24 hodin: skóre −0.5 z 5.
 - složka Sezónnost: -0.1 (váha 0.44) – V tomto měsíci Nasdaq 100 historicky průměrně −0,19 %.
 Přesnost biasu: 12 z 22 dní (55 %).
 Posledních 5 dní (bias → skutečný pohyb Nasdaqu): 2026-11-12 Mírně bearish → -0.30 %; 2026-11-13 Neutrální → -1.22 %; 2026-11-25 Bearish → -0.64 %; 2026-12-03 Bearish → +0.89 %; 2026-12-04 Bearish → -2.59 %
 
-SENTIMENT ZPRÁV (24 h): skóre -0.3 z 5, neutral.
-- CFTC Faces Multistate Lawsuit Over Prediction Market Authority (Investor's Business Daily)
-- The economy isn't doing Main Street many favors (CNBC Economy)
-- Financial system lacks capacity to bail out tech industry if a crisis is triggered – Allianz’s Mohamed El-Erian (Seeking Alpha)
-- Defense tech faces potential shakeout as venture capitalists reassess investments (Seeking Alpha)
-- Santander cuts proposed layoffs number in Spain's tech unit - report (Seeking Alpha)
-- GM promotes product chief Anderson, president Reuss amid Barra succession speculation (CNBC)
+SENTIMENT ZPRÁV (24 h): skóre -0.5 z 5, neutral.
+- APLD Stock Bounces: Why Financing Risks and Fed Policy Have Investors Divided (Benzinga)
+- Money is Growing Too Fast to Control Inflation (Téma: inflace)
+- Hindalco, Rio Tinto sign MoU to explore JV for aluminium smelting capacity expansion in India (Seeking Alpha)
+- Meta launches Muse AI agent in India, targets WhatsApp's 500M users (Seeking Alpha)
+- Business - US-China trade tensions run high as tariff truce deadline looms (Téma: cla)
+- November CPI Inflation Steadies at 3.7% as Gas Prices Ease. What It Means for Fed. (Barron's)
 
 KALENDÁŘ ZPRÁV Z USA (nejbližší):
 - Wed 16. 12. 14:30: Core Retail Sales m/m (dopad vysoký, očekávání -0.1%, minule 0.6%)
@@ -43,7 +43,7 @@ STATISTIKY TRHU pro dnešek: 0 výrazných situací spíš nahoru, 0 spíš dol�
 Archiv Nasdaqu: 1286 dní, Nasdaq rostl v 54 % dní.
 Běžný denní rozsah (medián 250 dní): 367 bodů, klidný den 260, divoký 491. Posledních 20 dní průměr 639 bodů.
 Nejživější hodiny (pražský čas): 15:00 (173 b.), 16:00 (171 b.), 17:00 (129 b.)
-Seance prorazí noční maximum v 55 % dní, noční minimum v 50 % (78 dní).
-Souvislosti trhů: za 20 dní Nasdaq -7.30 %, S&P 500 -7.80 %.
+Seance prorazí noční maximum v 54 % dní, noční minimum v 51 % (79 dní).
+Souvislosti trhů: za 20 dní Nasdaq -5.63 %, S&P 500 -7.26 %.
 PLÁN OD MENTORA: uživatel nahrává fotku nebo screenshot od mentora a opisuje zóny (cena od–do, odraz nahoru/dolů). Zóny se vyhodnotí jako fungovala / nefungovala / nedotkla se.
 KNIHY na webu: Trading in the Zone (Mark Douglas): Jeden obchod nic neznamená. Výhoda se ukáže až na sérii obchodů.; Best Loser Wins (Tom Hougaard): Nevyhrává ten, kdo má nejvíc pravdy. Vyhrává ten, kdo nejlépe prohrává.; Reminiscences of a Stock Operator (Edwin Lefèvre (podle života Jesse Livermora)): Na trhu se nic nového neděje. Co se děje dnes, už se dělo, protože lidská povaha se nemění.; Market Wizards (Jack D. Schwager): Neexistuje jedna správná metoda. Existuje jen tvoje metoda, kterou dodržuješ.; One Good Trade (Mike Bellafiore): Neobchoduj peníze. Obchoduj jeden dobrý obchod, a pak další.; Trading for a Living (Alexander Elder): Hlava, metoda, peníze. Bez kteréhokoli z nich nevydržíš.

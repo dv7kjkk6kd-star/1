@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Backtest deník</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=155"><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}window.TDux=function(){try{var u=JSON.parse(localStorage.getItem("ux")||"{}"),c="",F={sys:"-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif",read:"Atkinson Hyperlegible,Verdana,sans-serif",serif:"Newsreader,Georgia,serif",round:"Nunito,Arial Rounded MT Bold,sans-serif",mono:"JetBrains Mono,Menlo,Consolas,monospace"},G={read:"Atkinson+Hyperlegible:wght@400;700",round:"Nunito:wght@400;600;700;800",mono:"JetBrains+Mono:wght@400;600;700"};if(F[u.f]){c+="body,body *{font-family:"+F[u.f]+"!important}";if(G[u.f]&&!document.getElementById("uxf-"+u.f)){var l=document.createElement("link");l.id="uxf-"+u.f;l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family="+G[u.f]+"&display=swap";document.head.appendChild(l)}}if(u.z&&u.z!=1)c+="html{zoom:"+u.z+"}";var A={blue:["#38BDF8","#6366F1"],green:["#2EE6A6","#0EA5E9"],orange:["#FFB547","#FF6B8A"],pink:["#F472B6","#8B7CFF"],gold:["#E8C26A","#B9812C"],red:["#FF6B8A","#B91C1C"]};if(A[u.a])c+=":root{--acc:"+A[u.a][0]+"!important}button{background-image:linear-gradient(135deg,"+A[u.a][0]+","+A[u.a][1]+")}h2::before,.side a.on,.side a[aria-current]{border-color:"+A[u.a][0]+"!important}";if(u.bg===0)c+="body::before,body::after{background-image:none!important;opacity:0!important}";if(u.op!=null){var a=Math.max(0,Math.min(1,1-u.op/100)).toFixed(2),K=["section",".tile",".k",".p"];c+=K.map(function(x){return "html:not([data-theme=light]) "+x}).join(",")+"{background:rgba(16,22,40,"+a+")!important}";c+=K.map(function(x){return "html[data-theme=light] "+x}).join(",")+"{background:rgba(255,255,255,"+a+")!important}";if(u.op<=40)c+="section,.tile,.k,.p{backdrop-filter:none!important}"}if(u.bi!=null&&u.bg!==0){var v=(u.bi/100).toFixed(2);c+="html:not([data-theme=light]) body::before{filter:opacity("+v+")}html[data-theme=light] body::before{filter:invert(1) opacity("+v+")}"}if(u.an===0)c+="*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}";if(u.lh)c+="p,li,td,.hint,.facts li{line-height:1.8!important}";if(u.b)c+="body{font-weight:500}b,strong,h1,h2,h3{font-weight:800!important}";var s=document.getElementById("uxs")||document.createElement("style");s.id="uxs";s.textContent=c;document.head.appendChild(s)}catch(e){}};TDux();document.addEventListener("DOMContentLoaded",TDux);</script><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="favicon.svg?v=121"><link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png?v=121"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=121"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=121"><meta name="theme-color" content="#080C1A"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Kompas klidu"><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" integrity="sha384-9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4" crossorigin="anonymous"></script><style>
+<link rel="stylesheet" href="style.css?v=156"><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}window.TDux=function(){try{var u=JSON.parse(localStorage.getItem("ux")||"{}"),c="",F={sys:"-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif",read:"Atkinson Hyperlegible,Verdana,sans-serif",serif:"Newsreader,Georgia,serif",round:"Nunito,Arial Rounded MT Bold,sans-serif",mono:"JetBrains Mono,Menlo,Consolas,monospace"},G={read:"Atkinson+Hyperlegible:wght@400;700",round:"Nunito:wght@400;600;700;800",mono:"JetBrains+Mono:wght@400;600;700"};if(F[u.f]){c+="body,body *{font-family:"+F[u.f]+"!important}";if(G[u.f]&&!document.getElementById("uxf-"+u.f)){var l=document.createElement("link");l.id="uxf-"+u.f;l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family="+G[u.f]+"&display=swap";document.head.appendChild(l)}}if(u.z&&u.z!=1)c+="html{zoom:"+u.z+"}";var A={blue:["#38BDF8","#6366F1"],green:["#2EE6A6","#0EA5E9"],orange:["#FFB547","#FF6B8A"],pink:["#F472B6","#8B7CFF"],gold:["#E8C26A","#B9812C"],red:["#FF6B8A","#B91C1C"]};if(A[u.a])c+=":root{--acc:"+A[u.a][0]+"!important}button{background-image:linear-gradient(135deg,"+A[u.a][0]+","+A[u.a][1]+")}h2::before,.side a.on,.side a[aria-current]{border-color:"+A[u.a][0]+"!important}";if(u.bg===0)c+="body::before,body::after{background-image:none!important;opacity:0!important}";if(u.op!=null){var a=Math.max(0,Math.min(1,1-u.op/100)).toFixed(2),K=["section",".tile",".k",".p"];c+=K.map(function(x){return "html:not([data-theme=light]) "+x}).join(",")+"{background:rgba(16,22,40,"+a+")!important}";c+=K.map(function(x){return "html[data-theme=light] "+x}).join(",")+"{background:rgba(255,255,255,"+a+")!important}";if(u.op<=40)c+="section,.tile,.k,.p{backdrop-filter:none!important}"}if(u.bi!=null&&u.bg!==0){var v=(u.bi/100).toFixed(2);c+="html:not([data-theme=light]) body::before{filter:opacity("+v+")}html[data-theme=light] body::before{filter:invert(1) opacity("+v+")}"}if(u.an===0)c+="*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}";if(u.lh)c+="p,li,td,.hint,.facts li{line-height:1.8!important}";if(u.b)c+="body{font-weight:500}b,strong,h1,h2,h3{font-weight:800!important}";var s=document.getElementById("uxs")||document.createElement("style");s.id="uxs";s.textContent=c;document.head.appendChild(s)}catch(e){}};TDux();document.addEventListener("DOMContentLoaded",TDux);</script><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="favicon.svg?v=121"><link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png?v=121"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=121"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=121"><meta name="theme-color" content="#080C1A"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Kompas klidu"><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" integrity="sha384-9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4" crossorigin="anonymous"></script><style>
 #f .grid{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}#f .grid>label{min-width:0}#f select,#f input{width:100%;min-width:0;text-overflow:ellipsis}#f input[type=checkbox]{width:auto;flex:none;margin:0}#f .chip{white-space:nowrap;display:inline-flex}
 #f .sec{margin:20px 0 8px;padding-top:12px;border-top:1px solid var(--rule);font-size:16px}#f .sec:first-of-type{border-top:0;margin-top:6px;padding-top:0}
 #f label em{font-style:normal;color:var(--acc);font-weight:600}
@@ -969,7 +969,7 @@ if(cur!=="cs"){cookie(cur);
 <p class="empty">Zkopírovaná data vlož do chatu na claude.ai a napiš: „Rozeber mi můj deník.“</p><p id="cpmsg" class="empty"></p></section></div>
 <div id="t-disc" hidden><section class="p"><h2>Tiltmeter: křivka účtu a dodržování plánu</h2><div id="d-tilt"></div></section><section class="p"><h2>Cena obchodů mimo plán</h2><div id="d-leak"></div></section><section class="p"><h2>Emoce a chyby v penězích</h2><div id="d-emoc"></div></section><section class="p"><h2>Proč ztráty</h2><p class="hint" style="margin-top:-6px">Po každém stop lossu vybereš jedním kliknutím důvod. Tady vidíš, který důvod tě stojí nejvíc.</p><div id="d-why"></div></section><section class="p"><h2>Chování po ztrátě a přeobchodování</h2><p class="hint" style="margin-top:-6px">Vzorce, které často stojí peníze. Počítá se ze všech obchodů.</p><div id="d-beh"></div></section><div id="d-miss" hidden></div></div>
 <div id="t-setup" hidden><section class="p"><h2>Strategie a konfluence</h2><div id="d-pb"></div></section><section class="p" hidden><h2>Moje účty</h2><div id="d-acc"></div></section></div>
-<footer><p>Verze stránky (verze 155).</p></footer></main></div></div>
+<footer><p>Verze stránky (verze 156).</p></footer></main></div></div>
 
 <dialog id="dlg"><form id="f"><h2 id="dt">Nový obchod</h2><input type="hidden" name="id">
 <h3 class="sec">1. Zápis obchodu: vstup</h3>
@@ -1846,8 +1846,13 @@ async function ocrRun0(cv, psm, wl) {
   return (r.data.words || []).map(x => ({x: x.bbox.x0, y: x.bbox.y0, w: x.bbox.x1 - x.bbox.x0, h: x.bbox.y1 - x.bbox.y0, conf: x.confidence, text: x.text}));
 }
 function ocrCanvas(w, h) { const c = document.createElement("canvas"); c.width = w; c.height = h; return c; }
-async function ocrAxis(img) {
-  const W = img.width, H = img.height, x0 = Math.floor(W * 0.88), sc = 3, cw = W - x0;
+async function ocrAxis(img) {   // v156: osa nemusí být úplně vpravo (napravo může být seznam symbolů) → zkus víc pruhů, vezmi ten s nejvíc cenami v řadě
+  let best = null;
+  for (const [f0, f1] of [[0.88, 1], [0.79, 0.9], [0.7, 0.81]]) { const f = await ocrAxis1(img, f0, f1); if (f && (!best || f.n > best.n)) best = f; if (best && best.n >= 8) break; }
+  return best;
+}
+async function ocrAxis1(img, f0, f1) {
+  const W = img.width, H = img.height, x0 = Math.floor(W * f0), sc = 3, cw = Math.floor(W * f1) - x0;
   const c = ocrCanvas(cw * sc, H * sc), g = c.getContext("2d", {willReadFrequently: true}); g.imageSmoothingEnabled = true; g.drawImage(img, x0, 0, cw, H, 0, 0, cw * sc, H * sc);
   const id = g.getImageData(0, 0, c.width, c.height), p = id.data, n = p.length / 4, gr = new Uint8Array(n), hist = new Uint32Array(256);
   for (let i = 0; i < n; i++) { const v = (p[i * 4] + p[i * 4 + 1] + p[i * 4 + 2]) / 3 | 0; gr[i] = v; hist[v]++; }
@@ -1920,10 +1925,39 @@ function ocrZone(img, bx, edge, dirn, bgc) {
   }
   return last != null && Math.abs(last - edge) > 6 ? last : null;
 }
+function ocrPos(img) {
+  const W = img.width, H = img.height, xm = Math.floor(W * 0.88), c = ocrCanvas(W, H), g = c.getContext("2d", {willReadFrequently: true}); g.drawImage(img, 0, 0);
+  const p = g.getImageData(0, 0, W, H).data, d3 = (a, b) => Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]) + Math.abs(a[2] - b[2]);
+  const yel = i => p[i] > 200 && p[i + 1] > 200 && p[i] - p[i + 2] > 50 && p[i + 1] - p[i + 2] > 50 && Math.abs(p[i] - p[i + 1]) < 30;
+  const at = (x, y) => { const i = (y * W + Math.max(0, x)) * 4; return [p[i], p[i + 1], p[i + 2]]; };
+  const med = (y, xa, xb) => [0, 1, 2].map(k => { const a = []; for (let x = xa; x <= xb; x += 2) a.push(p[(y * W + x) * 4 + k]); a.sort((m, n) => m - n); return a[a.length >> 1]; });
+  const avg = (y, xa, xb) => { const s = [0, 0, 0]; let n = 0; for (let x = Math.max(0, xa); x <= Math.min(W - 1, xb); x++) { const i = (y * W + x) * 4; s[0] += p[i]; s[1] += p[i + 1]; s[2] += p[i + 2]; n++; } return s.map(v => v / Math.max(1, n)); };
+  let best = null;   // žlutá vstupní čára: souvislý žlutý úsek, nad a pod ním jiná barva (šedý a modrý rámeček)
+  for (let y = 4; y < H - 4; y++) { let run = 0;
+    for (let x = 0; x <= xm; x++) { if (x < xm && yel((y * W + x) * 4)) { run++; continue; }
+      if (run >= W * 0.025 && run < xm * 0.6) { const xa = x - run + 3, xb = x - 4, up = med(y - 4, xa, xb), dn = med(y + 4, xa, xb);
+        const sc = d3(up, dn) + Math.min(d3(up, at(xa - 10, y - 4)), d3(dn, at(xa - 10, y + 4)));
+        if (d3(up, dn) > 12 && (!best || sc > best.sc)) best = {y, x0: xa - 3, x1: xb + 3, up, dn, sc}; }
+      run = 0; } }
+  if (!best) return null;
+  const end = dir => { let last = best.y, gap = 0;   // rámeček končí tam, kde se na obou bocích přestane lišit od okolí
+    for (let y = best.y + dir * 3; y > 0 && y < H - 1; y += dir) {
+      const L = d3(avg(y, best.x0 + 3, best.x0 + 7), avg(y, best.x0 - 7, best.x0 - 3)), R = d3(avg(y, best.x1 - 7, best.x1 - 3), avg(y, best.x1 + 3, best.x1 + 7));
+      if (L > 15 && R > 15) { last = y; gap = 0; } else if (++gap > 6) break; }
+    return Math.abs(last - best.y) > 6 ? last : null; };
+  const blueDn = best.dn[2] - best.dn[0] > best.up[2] - best.up[0], stop = end(blueDn ? -1 : 1), tp = end(blueDn ? 1 : -1);
+  if (stop == null) return null;
+  return {entry: best.y, stop, tp, box: {x0: best.x0, x1: best.x1, y0: Math.min(best.y, stop, tp ?? best.y), y1: Math.max(best.y, stop, tp ?? best.y)}};
+}
 function ocrPick(labels, boxes, img, dir0) {
   const by = n => labels.filter(l => l.nm === n).map(l => l.y);
   const be = by("BE"), sl = by("SL");
   let t1 = by("TP1")[0] ?? null, t2 = by("TP2")[0] ?? null, e = null, s = null, src = "", bx = null;
+  const ps = ocrPos(img);
+  if (ps) { const sd = Math.sign(ps.entry - ps.stop), ok = y => y != null && Math.sign(y - ps.entry) === sd ? y : null;   // v156: nástroj pozice má přednost
+    const T1 = ok(t1) ?? ps.tp, T2 = ok(t2);
+    return {entry: ps.entry, stop: ps.stop, tp1: T1, tp2: T2 != null && T2 !== T1 ? T2 : null, dir: ps.stop > ps.entry ? "long" : "short", src: "boxpos", tpSrc: ok(t1) != null ? "label" : "box", box: ps.box, beY: be[0] ?? null};
+  }
   const far = t2 ?? t1;
   const pickSL = ref => { if (!sl.length) return null; if (ref == null || far == null) return sl[0];
     const side = Math.sign(far - ref), good = sl.filter(y => Math.sign(y - ref) === -side), pool = good.length ? good : sl;
@@ -1973,7 +2007,7 @@ function ocrShow(img, fit, lv, dirIn) {
         (lv.tp2 != null ? '<button type="button" class="ghost sm" data-ok="-tp2">TP2 nepoužít</button>' : "") +
         `<span style="display:inline-flex;gap:4px;margin-left:auto"><button type="button" class="ghost sm" data-nud="1" title="${kd(act)[1]} o 0,25 bodu výš">▲ 0,25</button><button type="button" class="ghost sm" data-nud="-1" title="${kd(act)[1]} o 0,25 bodu níž">▼ 0,25</button></span>`; };
     const draw = () => { paint(); btns();
-      $("ocrh").innerHTML = "Ceny jsem spočítal podle osy vpravo (přečteno " + fit.n + " cen). " + (lv.src && lv.src.startsWith("box") ? "Vstup je hranice boxu nástroje pozice" + (lv.src === "box+zone" ? ", stop konec druhého boxu" : "") + ", cíle podle tvých popisků TP. " : lv.src === "be" ? "Box pozice jsem nenašel, <b>vstup jsem vzal z čáry BE</b>. Jestli byl vstup jinde, oprav ho. " : "") +
+      $("ocrh").innerHTML = "Ceny jsem spočítal podle osy vpravo (přečteno " + fit.n + " cen). " + (lv.src === "boxpos" ? "Vstup je žlutá čára mezi rámečky, stop konec šedého rámečku, TP1 " + (lv.tpSrc === "label" ? "podle tvého popisku TP1. " : "konec modrého rámečku. ") : lv.src && lv.src.startsWith("box") ? "Vstup je hranice boxu nástroje pozice" + (lv.src === "box+zone" ? ", stop konec druhého boxu" : "") + ", cíle podle tvých popisků TP. " : lv.src === "be" ? "Box pozice jsem nenašel, <b>vstup jsem vzal z čáry BE</b>. Jestli byl vstup jinde, oprav ho. " : "") +
         "<b>Zkontroluj je.</b> Vyber tlačítko (teď: <b>" + kd(act)[1] + "</b>) a jeď myší: čára jede s tebou a lupa ukáže detail. Klikni, nebo chyť hotovou čáru a táhni ji. Jemně doladíš šipkami ↑ ↓ (o 0,25 bodu, se Shiftem o 1 bod) nebo tlačítky ▲ ▼."; };
     const pos = e => { const r = cv.getBoundingClientRect(); return {x: (e.clientX - r.left) * (cv.width / r.width) / sc, y: (e.clientY - r.top) * (cv.height / r.height) / sc}; };
     const near = p => { let best = null, bd = 9 / sc; OCRK.forEach(([k]) => { if (lv[k] == null) return; const dd = Math.abs(lv[k] - p.y); if (dd <= bd) { bd = dd; best = k; } }); return best; };
