@@ -1,4 +1,4 @@
-Datum a čas aktualizace: 17. 12. 2026 11:26 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
+Datum a čas aktualizace: 20. 12. 2026 21:34 (pražský čas). Obchoduje se MNQ (Micro Nasdaq futures), 1 bod = 2 $. Seance v New Yorku 9:30–16:00 = u nás obvykle 15:30–22:00.
 
 STRÁNKY WEBU:
 - Ráno: přehled: Přehled (Ranní souhrn trhu v kostce)
@@ -12,36 +12,37 @@ STRÁNKY WEBU:
 - Knihy: Knihy o tradingu (Hlavní myšlenky slavných knih o tradingu a psychologii)
 - Pomoc a nastavení: Příručka (Mapa aplikace: co kdy otevřít a kde co najdeš); AI asistent (Zeptej se na cokoliv o webu, dnešních datech i tradingu); Roadmap (Tvoje cesta k disciplinovanému obchodování); Nastavení (Účet, riziko a výchozí hodnoty)
 
-DNEŠNÍ BIAS: Bullish, skóre +6.8 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
-- složka Futures: +2.0 (váha 4.41) – Futures na Nasdaq a S&P 500 jsou v průměru +2,47 %.
-- složka Šířka akcií: +1.3 (váha 2.48) – 19 z 23 největších akcií je v plusu.
-- složka Strach (VIX): +1.6 (váha 2.25) – VIX se změnil o −7,95 %. Růst strachu bývá pro akcie špatný.
-- složka Dolar: +1.1 (váha 0.53) – Dolarový index se změnil o −0,32 %. Silný dolar akciím spíš škodí.
-- složka Výnosy dluhopisů: -0.6 (váha 0.88) – Výnos 10letých dluhopisů se změnil o +1,16 %. Růst výnosů tlačí akcie dolů.
-- složka Trend futures: +2.0 (váha 1.42) – Cena je o +1,53 % nad průměrem posledního dne.
-- složka Zprávy: -0.0 (váha 1.12) – Nálada v titulcích zpráv za 24 hodin: skóre −0.0 z 5.
-- složka Sezónnost: -0.1 (váha 0.44) – V tomto měsíci Nasdaq 100 historicky průměrně −0,19 %.
+DNEŠNÍ BIAS: Bullish, skóre +7.8 z 10 (−10 až +10). Bias se ukládá do 15:00 a pak se už nemění.
+- složka Futures: +2.0 (váha 4.53) – Futures na Nasdaq a S&P 500 jsou v průměru +2,56 %.
+- složka Šířka akcií: +2.0 (váha 2.34) – 23 z 23 největších akcií je v plusu.
+- složka Strach (VIX): +2.0 (váha 2.13) – VIX se změnil o −14,67 %. Růst strachu bývá pro akcie špatný.
+- složka Výnosy dluhopisů: -0.1 (váha 0.94) – Výnos 10letých dluhopisů se změnil o +0,16 %. Růst výnosů tlačí akcie dolů.
+- složka Trend futures: +2.0 (váha 1.47) – Cena je o +1,69 % nad průměrem posledního dne.
+- složka Zprávy: -0.1 (váha 1.06) – Nálada v titulcích zpráv za 24 hodin: skóre −0.3 z 5.
+- složka Sezónnost: -0.1 (váha 0.41) – V tomto měsíci Nasdaq 100 historicky průměrně −0,19 %.
+- složka Statistika: +1.0 (váha 1.0) – Statistiky trhu pro dnešek: 1 výrazných situací spíš nahoru, 0 spíš dolů.
 Přesnost biasu: 13 z 23 dní (57 %).
 Posledních 5 dní (bias → skutečný pohyb Nasdaqu): 2026-11-13 Neutrální → -1.22 %; 2026-11-25 Bearish → -0.64 %; 2026-12-03 Bearish → +0.89 %; 2026-12-04 Bearish → -2.59 %; 2026-12-16 Mírně bullish → +2.04 %
 
-SENTIMENT ZPRÁV (24 h): skóre -0.0 z 5, neutral.
-- European bosses now talk sovereignty 12 times as often as trade war (Téma: cla)
-- Romania reports EU's highest annual inflation in Nov (Téma: inflace)
-- Poundland rescued in last-minute deal that will save more than 10,000 jobs (BBC Business)
-- Helix BioPharma Corp. GAAP EPS of -C$0.04 (Seeking Alpha)
-- Apex Critical Metals Corp. GAAP EPS of -C$0.04 (Seeking Alpha)
-- When Will SpaceX Shares Hit Trump Accounts? Elon Musk Reveals Expected Distribution Date (Elon Musk (zprávy o něm))
+SENTIMENT ZPRÁV (24 h): skóre -0.3 z 5, neutral.
+- SpaceX prepares to launch new test flight of Starship, largest rocket ever flown (CNBC)
+- RBA Interest Rate Forecast: Inflation Could Delay Cuts as Growth Slows (Téma: inflace)
+- Disney Beats Doubters With Record-Smashing Debut for ‘Avengers: Doomsday’ (Barron's)
+- SA Asks: Which biotechs are most likely to be acquired near term? (Seeking Alpha)
+- Senate approves AI chip export control bills amid Nvidia scandal, sends to House (CNBC)
+- US Senate passes export-control legislation amid Nvidia concerns (Investing.com)
 
 KALENDÁŘ ZPRÁV Z USA (nejbližší):
-- Thu 17. 12. 14:30: Philly Fed Manufacturing Index (dopad střední, očekávání 12.3, minule 6.3)
-- Fri 18. 12. 16:00: Revised UoM Consumer Sentiment (dopad střední, očekávání 55.8, minule 55.7)
-- Fri 18. 12. 16:00: Revised UoM Inflation Expectations (dopad střední, očekávání –, minule 3.5%)
+- Tue 22. 12. 16:00: CB Consumer Confidence (dopad střední, očekávání 101.6, minule 103.3)
+- Wed 23. 12. 14:30: Core PCE Price Index m/m (dopad vysoký, očekávání 0.2%, minule 0.3%)
+- Wed 23. 12. 14:30: Final GDP q/q (dopad vysoký, očekávání 4.3%, minule 4.3%)
+- Wed 23. 12. 14:30: Final GDP Price Index q/q (dopad střední, očekávání 1.9%, minule 1.9%)
 
-STATISTIKY TRHU pro dnešek: 0 výrazných situací spíš nahoru, 0 spíš dolů (po zkoušce naživo).
-Archiv Nasdaqu: 1288 dní, Nasdaq rostl v 54 % dní.
-Běžný denní rozsah (medián 250 dní): 367 bodů, klidný den 260, divoký 494. Posledních 20 dní průměr 636 bodů.
+STATISTIKY TRHU pro dnešek: 1 výrazných situací spíš nahoru, 0 spíš dolů (po zkoušce naživo).
+Archiv Nasdaqu: 1290 dní, Nasdaq rostl v 54 % dní.
+Běžný denní rozsah (medián 250 dní): 372 bodů, klidný den 261, divoký 503. Posledních 20 dní průměr 618 bodů.
 Nejživější hodiny (pražský čas): 15:00 (174 b.), 16:00 (171 b.), 17:00 (129 b.)
-Seance prorazí noční maximum v 55 % dní, noční minimum v 50 % (80 dní).
-Souvislosti trhů: za 20 dní Nasdaq -3.05 %, S&P 500 -5.26 %.
+Seance prorazí noční maximum v 56 % dní, noční minimum v 49 % (82 dní).
+Souvislosti trhů: za 20 dní Nasdaq +5.71 %, S&P 500 +2.43 %.
 PLÁN OD MENTORA: uživatel nahrává fotku nebo screenshot od mentora a opisuje zóny (cena od–do, odraz nahoru/dolů). Zóny se vyhodnotí jako fungovala / nefungovala / nedotkla se.
 KNIHY na webu: Trading in the Zone (Mark Douglas): Jeden obchod nic neznamená. Výhoda se ukáže až na sérii obchodů.; Best Loser Wins (Tom Hougaard): Nevyhrává ten, kdo má nejvíc pravdy. Vyhrává ten, kdo nejlépe prohrává.; Reminiscences of a Stock Operator (Edwin Lefèvre (podle života Jesse Livermora)): Na trhu se nic nového neděje. Co se děje dnes, už se dělo, protože lidská povaha se nemění.; Market Wizards (Jack D. Schwager): Neexistuje jedna správná metoda. Existuje jen tvoje metoda, kterou dodržuješ.; One Good Trade (Mike Bellafiore): Neobchoduj peníze. Obchoduj jeden dobrý obchod, a pak další.; Trading for a Living (Alexander Elder): Hlava, metoda, peníze. Bez kteréhokoli z nich nevydržíš.
